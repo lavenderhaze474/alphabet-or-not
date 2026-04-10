@@ -1,0 +1,88 @@
+Alphabet = (input("Enter any character:"))
+
+a = Alphabet
+A = Alphabet
+
+b = Alphabet
+B = Alphabet
+
+c = Alphabet
+C = Alphabet
+
+d = Alphabet
+D = Alphabet
+
+e = Alphabet
+E = Alphabet
+
+f = Alphabet
+F = Alphabet
+
+g = Alphabet
+G = Alphabet
+
+h = Alphabet
+H = Alphabet
+
+i = Alphabet
+I = Alphabet
+
+j = Alphabet
+J = Alphabet
+
+k = Alphabet
+K = Alphabet
+
+l = Alphabet
+L = Alphabet
+
+m = Alphabet
+M = Alphabet
+
+n = Alphabet
+N = Alphabet
+
+o = Alphabet
+O = Alphabet
+
+p = Alphabet
+P = Alphabet
+
+q = Alphabet
+Q = Alphabet
+
+r = Alphabet
+R = Alphabet
+
+s = Alphabet
+S = Alphabet
+
+t = Alphabet
+T = Alphabet
+
+u = Alphabet
+U = Alphabet
+
+v = Alphabet
+V = Alphabet
+
+w = Alphabet
+W = Alphabet
+
+x = Alphabet
+X= Alphabet
+
+y = Alphabet
+Y = Alphabet
+
+z = Alphabet
+Z = Alphabet
+
+if input == Alphabet:
+ print("This is a letter in the alphabet")
+
+else:
+
+ print("This is NOT a letter in teh alphabet")
+
+
